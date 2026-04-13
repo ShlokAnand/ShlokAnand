@@ -61,4 +61,5 @@ Version Control: Git • GitHub
 ## 📫 Contact
 
 GitHub: https://github.com/ShlokAnand
-Email: (add your email here)
+Email: shlokanand80@gmail.com
+
