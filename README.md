@@ -28,11 +28,11 @@ Frontend Development: HTML • CSS • JavaScript
 
 Backend Development: Flask
 
-AI/ML: Scikit-learn • Pandas • NumPy • TensorFlow / PyTorch
+AI/ML: Pandas • NumPy • TensorFlow / PyTorch
 
 Computer Vision: YOLOv8 • OpenCV
 
-Languages: Python • C++ • JavaScript • Java
+Languages: Python • C • JavaScript • Java
 
 Version Control: Git • GitHub
 
@@ -50,11 +50,6 @@ Version Control: Git • GitHub
 * Built using DenseNet-121
 * Classifies crops into healthy and diseased
 
----
-
-## 📌 Fun Facts
-
-💡 I enjoy solving real-world problems using AI, especially in traffic systems and agriculture
 
 ---
 
